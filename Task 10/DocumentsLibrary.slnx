@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DocumentsLibrary.Tests/DocumentsLibrary.Tests.csproj" />
+  <Project Path="DocumentsLibrary/DocumentsLibrary.csproj" />
+  <Project Path="Lab10App/Lab10App.csproj" Id="51dc3e51-7ca9-4a5e-a4d4-463a3818b0cb" />
+</Solution>
