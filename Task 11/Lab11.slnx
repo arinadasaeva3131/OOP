@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DocumentsLibrary.Tests/DocumentsLibrary.Tests.csproj" />
+  <Project Path="DocumentsLibrary/DocumentsLibrary.csproj" />
+  <Project Path="Lab11App/Lab11App.csproj" />
+</Solution>
